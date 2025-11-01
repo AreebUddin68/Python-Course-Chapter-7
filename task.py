@@ -87,3 +87,23 @@ for i in range(1, n + 1):
     print(" " * (n-i), end="")
     print("*" * (2*i-1), end="")
     print("\n")
+
+# Question 8:
+for i in range (1, n + 1):
+    print("*" * i, end="")
+    print("")
+
+# Question 9:
+for i in range (1, n + 1):
+    if i == 1 or i == n:
+        print("*" * n, end="")
+    else:
+        print("*", end="")
+        print(" " * (n - 2), end="")
+        print("*", end="")    
+    print("")
+
+# Question 10:(print reverse table of a give number)
+num = int(input("Enter a number to print its reverse multiplication table: "))
+for i in range(10, 0, -1):
+    print(f"{num} x {i} = {num * i}")
